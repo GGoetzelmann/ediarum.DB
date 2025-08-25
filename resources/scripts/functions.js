@@ -36,7 +36,7 @@ function data_xql(rootName, root) {
                     $('#document').text("Loading..");
                     $.ajax({
                         dataType: 'text',
-                        url: "./../../modules/load.xql?path="+node.data.key+'/'+node.data.title,
+                        url: "load.xql?path="+node.data.key+'/'+node.data.title,
                         success: function( xml ){
                             //$('#document').append((new XMLSerializer()).serializeToString(xml));
                             $('#document').text($.trim(xml));
@@ -55,7 +55,7 @@ function data_xql(rootName, root) {
                             //$("#executeButton").show();
                         } else {
                             //$("#executeButton").hide();
-                            $("#downloadButton > a").attr("href","./../../modules/download.xql?file="+node.data.key+"/"+node.data.title);
+                            $("#downloadButton > a").attr("href","download.xql?file="+node.data.key+"/"+node.data.title);
                             $("#downloadButton > a").attr("download",node.data.title);
                             $("#downloadButton").attr("class","enabled");
                         }

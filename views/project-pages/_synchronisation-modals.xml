@@ -31,7 +31,7 @@ $(document).ready(function() {
 function updateProgress() {
     $.ajax({
         type: "POST",
-        url: "./../../modules/progress.xql",
+        url: "progress.xql",
         data: "{}",
         dataType: "json",
         async: true,
